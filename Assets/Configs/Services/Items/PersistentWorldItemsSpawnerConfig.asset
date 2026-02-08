@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3947248dbfc1442286ca0c5d512aaf2c, type: 3}
   m_Name: PersistentWorldItemsSpawnerConfig
   m_EditorClassIdentifier: 
-  _itemsCount: 50
+  _itemsCount: 6
