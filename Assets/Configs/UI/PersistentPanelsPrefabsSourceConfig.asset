@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48ffd10f249349cebff8659ce1723ba3, type: 3}
+  m_Name: PersistentPanelsPrefabsSourceConfig
+  m_EditorClassIdentifier: 
+  _panelsPrefabs:
+  - {fileID: 6340112580922679011, guid: 3798e46d4434f1444928b864be3354fb, type: 3}
+  - {fileID: -2455268992686691751, guid: 29dedcd0932eff14eb6981ed9ae34194, type: 3}

@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Prefabs/UI/GameHUD/GameHUD.uss?fileID=7433441132597879392&amp;guid=ed303895276ab3f4eb43572c5a8f4a72&amp;type=3#GameHUD" />
+    <ui:VisualElement name="HintContainer" enabled="true" class="hint-container" style="flex-grow: 1; position: absolute; width: 275px; height: 85px; top: 50%; left: auto; right: 0; bottom: auto; background-color: rgba(0, 0, 0, 0.4); align-items: center; justify-content: center;">
+        <ui:Label text="Take item [{0}]" enabled="true" enable-rich-text="true" name="TakeItemHint" class="take-item-hint" style="font-size: 31px; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=5b1443338d042384689c4654d6ecd133&amp;type=3#NotInter-Regular&quot;); -unity-font-style: normal;" />
+    </ui:VisualElement>
+</ui:UXML>

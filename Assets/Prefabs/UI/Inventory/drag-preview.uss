@@ -1,0 +1,12 @@
+.main-icon {
+    width: 130px;
+    height: 130px;
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+}
+
+.count {
+}

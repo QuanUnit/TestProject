@@ -1,0 +1,74 @@
+{
+  "Items": [
+    {
+      "Id": {
+        "_idBody": "a3b5f7c9-2d4e-6f8a-1b3c-5d7e9f0a2b4c"
+      },
+      "Name": "Health Potion",
+      "IsStackable": true,
+      "StackSize": 2,
+      "Color": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    {
+      "Id": {
+        "_idBody": "b2c4d6e8-3f5a-7b9c-2d4e-6f8a1b3c5d7e"
+      },
+      "Name": "Mana Crystal",
+      "IsStackable": false,
+      "StackSize": 1,
+      "Color": {
+        "r": 0.0,
+        "g": 0.5,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "Id": {
+        "_idBody": "c9d1e3f5-6a8b-4c2d-3e7f-9a1b5c7d3e9f"
+      },
+      "Name": "Gold Coin",
+      "IsStackable": true,
+      "StackSize": 3,
+      "Color": {
+        "r": 1.0,
+        "g": 0.84,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    {
+      "Id": {
+        "_idBody": "d8e2f4a6-7b9c-5d3e-4f8a-2b6c8d0e1f3a"
+      },
+      "Name": "Iron Sword",
+      "IsStackable": false,
+      "StackSize": 1,
+      "Color": {
+        "r": 0.2,
+        "g": 0.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "Id": {
+        "_idBody": "e7f1a3c5-8c9d-6e2f-5a3b-7c9d1e3f5a7b"
+      },
+      "Name": "Mysterious Key",
+      "IsStackable": true,
+      "StackSize": 2,
+      "Color": {
+        "r": 0.8,
+        "g": 0.0,
+        "b": 0.8,
+        "a": 1.0
+      }
+    }
+  ]
+}

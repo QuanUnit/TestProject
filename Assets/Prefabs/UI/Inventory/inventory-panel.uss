@@ -1,0 +1,12 @@
+.panel {
+}
+
+.inventory-container {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    max-height: 450px;
+    width: 900px;
+    background-color: rgb(31, 31, 31);
+}
